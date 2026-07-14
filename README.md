@@ -4,10 +4,11 @@
 
 ## 覆盖范围
 
-- 4,273 条唯一界面文案
-- 8,910 个实际补丁位置
+- 4,278 条唯一界面文案
+- 8,919 个 Workbench 实际补丁位置
 - Cursor 设置、Agent、模型、工具、浏览器、Git/PR、通知和自动化等界面
 - macOS 原生菜单：文件、编辑、选择、查看、转到、运行、终端、窗口、帮助
+- 原生编辑菜单：撤销、重做、剪切、复制、粘贴、全选
 - 3 个主要 Workbench bundle 已通过 JavaScript 语法检查
 - 补丁哈希、文件大小和字节级恢复验证均通过
 
@@ -28,7 +29,7 @@ git clone https://github.com/happywa147/cursor-zh-full.git
 cd cursor-zh-full
 
 SOURCE="/Applications/Cursor.app"
-TARGET="$HOME/Applications/Cursor 中文完整版 3.11.19.app"
+TARGET="$HOME/Applications/Cursor 中文完整版 3.11.19 v4.app"
 
 ditto --norsrc --noextattr --noacl --noqtn "$SOURCE" "$TARGET"
 
@@ -37,6 +38,18 @@ python3 versions/3.11.19/apply_v3_combined.py \
   --dry-run
 
 python3 versions/3.11.19/apply_v3_combined.py \
+  --app "$TARGET"
+
+python3 versions/3.11.19/apply_v3_combined.py \
+  --app "$TARGET" \
+  --plan versions/3.11.19/residual_v4_patch_plan.json \
+  --dry-run
+
+python3 versions/3.11.19/apply_v3_combined.py \
+  --app "$TARGET" \
+  --plan versions/3.11.19/residual_v4_patch_plan.json
+
+python3 versions/3.11.19/patch_native_edit_menu.py \
   --app "$TARGET"
 
 python3 patch_native_menu.py apply \
@@ -55,6 +68,8 @@ open "$TARGET"
 
 - `versions/3.11.19/apply_v3_combined.py`：独立补丁应用器。
 - `versions/3.11.19/v3_combined_plan.json`：版本锁定的最终补丁计划。
+- `versions/3.11.19/residual_v4_patch_plan.json`：v4 残留清扫补丁。
+- `versions/3.11.19/patch_native_edit_menu.py`：修复 Electron 原生编辑菜单。
 - `versions/3.11.19/translations_*.json`：最终翻译数据。
 - `versions/3.11.19/v3_verification.json`：语法、哈希及恢复验证报告。
 - `patch_native_menu.py`：修复 macOS 原生菜单语言包模块映射。
@@ -64,7 +79,8 @@ open "$TARGET"
 ```bash
 python3 -m py_compile \
   patch_native_menu.py \
-  versions/3.11.19/apply_v3_combined.py
+  versions/3.11.19/apply_v3_combined.py \
+  versions/3.11.19/patch_native_edit_menu.py
 
 python3 test_patch_native_menu.py
 ```

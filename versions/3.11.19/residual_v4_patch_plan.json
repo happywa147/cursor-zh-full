@@ -1,0 +1,381 @@
+{
+  "format": 1,
+  "kind": "v4_residual_cleanup",
+  "cursor_version": "3.11.19",
+  "created_at": 1784011828,
+  "base": "v3_combined_plan.json",
+  "unique_count": 5,
+  "combined_location_count": 9,
+  "files": [
+    {
+      "relative_path": "Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js",
+      "original_sha256": "59ee09bbc8e92769d687ed52fc682c6888f401ad0ca535deded662899c7a4bac",
+      "patched_sha256": "64df02f20dc83092214432ee1fc7a131c5217d402389c65aba0976f96a99ebf8",
+      "original_size": 41055847,
+      "patched_size": 41055849,
+      "changes": [
+        {
+          "relative_path": "Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js",
+          "bundle": "workbench.desktop.main.js",
+          "locator": "Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js@30620611",
+          "offset": 30620611,
+          "end": 30620618,
+          "original_literal": "\"Await\"",
+          "original_literal_sha256": "5531c1337ca15374b40b2f334dfbb86235f3c08a64e10c485aa6883756fcee4f",
+          "quote": "\"",
+          "literal_kind": "string",
+          "field": "label",
+          "field_evidence": {
+            "field": "label",
+            "sibling_keys": [
+              "label",
+              "support",
+              "lane"
+            ],
+            "sibling_values": [
+              {
+                "key": "label",
+                "value": "Await"
+              },
+              {
+                "key": "support",
+                "value": "rendered"
+              },
+              {
+                "key": "lane",
+                "value": "waiting"
+              }
+            ]
+          },
+          "context_before": "t);case Ye.MCP:case Ye.WEB_FETCH:case Ye.WEB_SEARCH:return nfa(t.smartModeApprovalReason);default:return}}Al();var KYv={label:\"工具调用\",support:\"placeholder\"},QYv={[Ye.UNSPECIFIED]:{label:\"UNSPECIFIED\",support:\"placeholder\"},[Ye.AWAIT]:{label:",
+          "context_after": ",support:\"rendered\",lane:\"waiting\"},[Ye.AWAIT_TASK]:{label:\"Await task\",support:\"rendered\",lane:\"waiting\"},[Ye.DELETE_FILE]:{label:\"删除文件\",support:\"rendered\",lane:\"fileChange\"},[Ye.EDIT_FILE_V2]:{label:\"编辑文件\",support:\"rendered\",lane:\"fileCha",
+          "context_sha256": "d6b2e1b7e370f1fce2aaa564f58bca683256bd44d9c0acf14b2ec9963f90cf70",
+          "original": "Await",
+          "translation": "等待",
+          "replacement_literal": "\"等待\""
+        },
+        {
+          "relative_path": "Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js",
+          "bundle": "workbench.desktop.main.js",
+          "locator": "Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js@30620677",
+          "offset": 30620677,
+          "end": 30620689,
+          "original_literal": "\"Await task\"",
+          "original_literal_sha256": "0a4d330b91ad9d8ca7acbdbc58551f7411d532fecc1349a3d8ae09e5b6419323",
+          "quote": "\"",
+          "literal_kind": "string",
+          "field": "label",
+          "field_evidence": {
+            "field": "label",
+            "sibling_keys": [
+              "label",
+              "support",
+              "lane"
+            ],
+            "sibling_values": [
+              {
+                "key": "label",
+                "value": "Await task"
+              },
+              {
+                "key": "support",
+                "value": "rendered"
+              },
+              {
+                "key": "lane",
+                "value": "waiting"
+              }
+            ]
+          },
+          "context_before": "martModeApprovalReason);default:return}}Al();var KYv={label:\"工具调用\",support:\"placeholder\"},QYv={[Ye.UNSPECIFIED]:{label:\"UNSPECIFIED\",support:\"placeholder\"},[Ye.AWAIT]:{label:\"Await\",support:\"rendered\",lane:\"waiting\"},[Ye.AWAIT_TASK]:{label:",
+          "context_after": ",support:\"rendered\",lane:\"waiting\"},[Ye.DELETE_FILE]:{label:\"删除文件\",support:\"rendered\",lane:\"fileChange\"},[Ye.EDIT_FILE_V2]:{label:\"编辑文件\",support:\"rendered\",lane:\"fileChange\"},[Ye.GET_MCP_TOOLS]:{label:\"获取 MCP 工具\",support:\"rendered\"},[Ye.GLO",
+          "context_sha256": "0ab04bfdfaaf2be9ed6da6bf773b33ea848f9678b800682f97d59c02f5100a5b",
+          "original": "Await task",
+          "translation": "等待任务",
+          "replacement_literal": "\"等待任务\""
+        },
+        {
+          "relative_path": "Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js",
+          "bundle": "workbench.desktop.main.js",
+          "locator": "Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js@38487336",
+          "offset": 38487336,
+          "end": 38487371,
+          "original_literal": "\"Not logged into Cursor Enterprise\"",
+          "original_literal_sha256": "0cb94f598d8116a1f450cb694c2de1ef1e53ba4f9af6ed875d6ff177b4bd9a47",
+          "quote": "\"",
+          "literal_kind": "string",
+          "field": "title",
+          "field_evidence": {
+            "field": "title",
+            "sibling_keys": [
+              "title",
+              "detail",
+              "shouldShowImmediateError",
+              "isRetryable",
+              "showRequestId"
+            ],
+            "sibling_values": [
+              {
+                "key": "title",
+                "value": "Not logged into Cursor Enterprise"
+              },
+              {
+                "key": "detail",
+                "value": "管理员已将 Cursor 配置为必须属于公司的 Cursor Enterprise 账户才能使用 AI 功能。\n请确认已登录正确的账户以继续"
+              }
+            ]
+          },
+          "context_before": "Time=r,this.authDebugLog(\"isAllowedByTeamPolicy: Logging out user due to AllowedTeamId policy violation\"),this.uiOverlayService.showErrorMetadata({case:\"auth\",source:\"other\",error:new MR({error:Ic.NOT_LOGGED_IN,isExpected:!0,details:{title:",
+          "context_after": ",detail:\"管理员已将 Cursor 配置为必须属于公司的 Cursor Enterprise 账户才能使用 AI 功能。\\n请确认已登录正确的账户以继续\",shouldShowImmediateError:!0,isRetryable:!1,showRequestId:!1}})}),this.logout())}else this.uiOverlayService.errorMetadata.value.case===\"auth\"&&this.uiOverlaySe",
+          "context_sha256": "9272e43cbb8b087010c649d882020fd5877215c0a5787d61f117795620f91cb9",
+          "original": "Not logged into Cursor Enterprise",
+          "translation": "未登录 Cursor Enterprise",
+          "replacement_literal": "\"未登录 Cursor Enterprise\""
+        },
+        {
+          "relative_path": "Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js",
+          "bundle": "workbench.desktop.main.js",
+          "locator": "Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js@38488594",
+          "offset": 38488594,
+          "end": 38488625,
+          "original_literal": "\"Not in Cursor Enterprise team\"",
+          "original_literal_sha256": "25328c8d7bef5246ad77ed2e6c81968ad9c604de0ac9171d5fb564c1b0c94bc6",
+          "quote": "\"",
+          "literal_kind": "string",
+          "field": "title",
+          "field_evidence": {
+            "field": "title",
+            "sibling_keys": [
+              "title",
+              "detail",
+              "shouldShowImmediateError",
+              "isRetryable",
+              "showRequestId"
+            ],
+            "sibling_values": [
+              {
+                "key": "title",
+                "value": "Not in Cursor Enterprise team"
+              },
+              {
+                "key": "detail",
+                "value": "此仓库要求你属于公司的 Cursor Enterprise 账户才能使用 AI 功能。\n请确认已登录正确的账户以继续"
+              }
+            ]
+          },
+          "context_before": "e=n,this.authDebugLog(\"isInTeamIfEnforced: Logging out user due to workspace team enforcement violation\"),this.uiOverlayService.showErrorMetadata({case:\"auth\",source:\"other\",error:new MR({error:Ic.NOT_LOGGED_IN,isExpected:!0,details:{title:",
+          "context_after": ",detail:\"此仓库要求你属于公司的 Cursor Enterprise 账户才能使用 AI 功能。\\n请确认已登录正确的账户以继续\",shouldShowImmediateError:!0,isRetryable:!1,showRequestId:!1}})}),this.logout())}else this.uiOverlayService.errorMetadata.value.case===\"auth\"&&this.uiOverlayService.closeE",
+          "context_sha256": "179a82586764cb4ab0c305d8064cb1fed404b6cdb75c24549e77de7a3d74ee47",
+          "original": "Not in Cursor Enterprise team",
+          "translation": "不在 Cursor Enterprise 团队中",
+          "replacement_literal": "\"不在 Cursor Enterprise 团队中\""
+        }
+      ]
+    },
+    {
+      "relative_path": "Contents/Resources/app/out/vs/workbench/workbench.glass.main.js",
+      "original_sha256": "745df47cdafe829ba38cb3b4c12cf65158af4eda66765a58286891708b2e7e60",
+      "patched_sha256": "84a43133d3d568359499f9b3c7874242e318c1273a3ad13e0402215095b0b516",
+      "original_size": 46165252,
+      "patched_size": 46165253,
+      "changes": [
+        {
+          "relative_path": "Contents/Resources/app/out/vs/workbench/workbench.glass.main.js",
+          "bundle": "workbench.glass.main.js",
+          "locator": "Contents/Resources/app/out/vs/workbench/workbench.glass.main.js@31057221",
+          "offset": 31057221,
+          "end": 31057228,
+          "original_literal": "\"Await\"",
+          "original_literal_sha256": "5531c1337ca15374b40b2f334dfbb86235f3c08a64e10c485aa6883756fcee4f",
+          "quote": "\"",
+          "literal_kind": "string",
+          "field": "label",
+          "field_evidence": {
+            "field": "label",
+            "sibling_keys": [
+              "label",
+              "support",
+              "lane"
+            ],
+            "sibling_values": [
+              {
+                "key": "label",
+                "value": "Await"
+              },
+              {
+                "key": "support",
+                "value": "rendered"
+              },
+              {
+                "key": "lane",
+                "value": "waiting"
+              }
+            ]
+          },
+          "context_before": "e);case vt.MCP:case vt.WEB_FETCH:case vt.WEB_SEARCH:return Vol(e.smartModeApprovalReason);default:return}}vu();var QD_={label:\"工具调用\",support:\"placeholder\"},YD_={[vt.UNSPECIFIED]:{label:\"UNSPECIFIED\",support:\"placeholder\"},[vt.AWAIT]:{label:",
+          "context_after": ",support:\"rendered\",lane:\"waiting\"},[vt.AWAIT_TASK]:{label:\"Await task\",support:\"rendered\",lane:\"waiting\"},[vt.DELETE_FILE]:{label:\"删除文件\",support:\"rendered\",lane:\"fileChange\"},[vt.EDIT_FILE_V2]:{label:\"编辑文件\",support:\"rendered\",lane:\"fileCha",
+          "context_sha256": "ccec0aca924e8ad6042b6bf5c3b88c65806381dc18c7404fc19d5ec2be0cff5a",
+          "original": "Await",
+          "translation": "等待",
+          "replacement_literal": "\"等待\""
+        },
+        {
+          "relative_path": "Contents/Resources/app/out/vs/workbench/workbench.glass.main.js",
+          "bundle": "workbench.glass.main.js",
+          "locator": "Contents/Resources/app/out/vs/workbench/workbench.glass.main.js@31057287",
+          "offset": 31057287,
+          "end": 31057299,
+          "original_literal": "\"Await task\"",
+          "original_literal_sha256": "0a4d330b91ad9d8ca7acbdbc58551f7411d532fecc1349a3d8ae09e5b6419323",
+          "quote": "\"",
+          "literal_kind": "string",
+          "field": "label",
+          "field_evidence": {
+            "field": "label",
+            "sibling_keys": [
+              "label",
+              "support",
+              "lane"
+            ],
+            "sibling_values": [
+              {
+                "key": "label",
+                "value": "Await task"
+              },
+              {
+                "key": "support",
+                "value": "rendered"
+              },
+              {
+                "key": "lane",
+                "value": "waiting"
+              }
+            ]
+          },
+          "context_before": "martModeApprovalReason);default:return}}vu();var QD_={label:\"工具调用\",support:\"placeholder\"},YD_={[vt.UNSPECIFIED]:{label:\"UNSPECIFIED\",support:\"placeholder\"},[vt.AWAIT]:{label:\"Await\",support:\"rendered\",lane:\"waiting\"},[vt.AWAIT_TASK]:{label:",
+          "context_after": ",support:\"rendered\",lane:\"waiting\"},[vt.DELETE_FILE]:{label:\"删除文件\",support:\"rendered\",lane:\"fileChange\"},[vt.EDIT_FILE_V2]:{label:\"编辑文件\",support:\"rendered\",lane:\"fileChange\"},[vt.GET_MCP_TOOLS]:{label:\"获取 MCP 工具\",support:\"rendered\"},[vt.GLO",
+          "context_sha256": "36293512ff9fa3a489e1970b16212e5680a854d3a125c3e37e7d61ad4a4a50ba",
+          "original": "Await task",
+          "translation": "等待任务",
+          "replacement_literal": "\"等待任务\""
+        },
+        {
+          "relative_path": "Contents/Resources/app/out/vs/workbench/workbench.glass.main.js",
+          "bundle": "workbench.glass.main.js",
+          "locator": "Contents/Resources/app/out/vs/workbench/workbench.glass.main.js@38230016",
+          "offset": 38230016,
+          "end": 38230051,
+          "original_literal": "\"Not logged into Cursor Enterprise\"",
+          "original_literal_sha256": "0cb94f598d8116a1f450cb694c2de1ef1e53ba4f9af6ed875d6ff177b4bd9a47",
+          "quote": "\"",
+          "literal_kind": "string",
+          "field": "title",
+          "field_evidence": {
+            "field": "title",
+            "sibling_keys": [
+              "title",
+              "detail",
+              "shouldShowImmediateError",
+              "isRetryable",
+              "showRequestId"
+            ],
+            "sibling_values": [
+              {
+                "key": "title",
+                "value": "Not logged into Cursor Enterprise"
+              },
+              {
+                "key": "detail",
+                "value": "管理员已将 Cursor 配置为必须属于公司的 Cursor Enterprise 账户才能使用 AI 功能。\n请确认已登录正确的账户以继续"
+              }
+            ]
+          },
+          "context_before": "Time=r,this.authDebugLog(\"isAllowedByTeamPolicy: Logging out user due to AllowedTeamId policy violation\"),this.uiOverlayService.showErrorMetadata({case:\"auth\",source:\"other\",error:new rR({error:sa.NOT_LOGGED_IN,isExpected:!0,details:{title:",
+          "context_after": ",detail:\"管理员已将 Cursor 配置为必须属于公司的 Cursor Enterprise 账户才能使用 AI 功能。\\n请确认已登录正确的账户以继续\",shouldShowImmediateError:!0,isRetryable:!1,showRequestId:!1}})}),this.logout())}else this.uiOverlayService.errorMetadata.value.case===\"auth\"&&this.uiOverlaySe",
+          "context_sha256": "f9365e7c0320a4ebb9643b1f36524f6ee3293eaaae3fc3b7c70ccc3b25de61d5",
+          "original": "Not logged into Cursor Enterprise",
+          "translation": "未登录 Cursor Enterprise",
+          "replacement_literal": "\"未登录 Cursor Enterprise\""
+        },
+        {
+          "relative_path": "Contents/Resources/app/out/vs/workbench/workbench.glass.main.js",
+          "bundle": "workbench.glass.main.js",
+          "locator": "Contents/Resources/app/out/vs/workbench/workbench.glass.main.js@38231274",
+          "offset": 38231274,
+          "end": 38231305,
+          "original_literal": "\"Not in Cursor Enterprise team\"",
+          "original_literal_sha256": "25328c8d7bef5246ad77ed2e6c81968ad9c604de0ac9171d5fb564c1b0c94bc6",
+          "quote": "\"",
+          "literal_kind": "string",
+          "field": "title",
+          "field_evidence": {
+            "field": "title",
+            "sibling_keys": [
+              "title",
+              "detail",
+              "shouldShowImmediateError",
+              "isRetryable",
+              "showRequestId"
+            ],
+            "sibling_values": [
+              {
+                "key": "title",
+                "value": "Not in Cursor Enterprise team"
+              },
+              {
+                "key": "detail",
+                "value": "此仓库要求你属于公司的 Cursor Enterprise 账户才能使用 AI 功能。\n请确认已登录正确的账户以继续"
+              }
+            ]
+          },
+          "context_before": "e=n,this.authDebugLog(\"isInTeamIfEnforced: Logging out user due to workspace team enforcement violation\"),this.uiOverlayService.showErrorMetadata({case:\"auth\",source:\"other\",error:new rR({error:sa.NOT_LOGGED_IN,isExpected:!0,details:{title:",
+          "context_after": ",detail:\"此仓库要求你属于公司的 Cursor Enterprise 账户才能使用 AI 功能。\\n请确认已登录正确的账户以继续\",shouldShowImmediateError:!0,isRetryable:!1,showRequestId:!1}})}),this.logout())}else this.uiOverlayService.errorMetadata.value.case===\"auth\"&&this.uiOverlayService.closeE",
+          "context_sha256": "1d9dd21d61c141394f1345b431e0dfe6db38dd23fbcba80ed4d5c79a64a4846b",
+          "original": "Not in Cursor Enterprise team",
+          "translation": "不在 Cursor Enterprise 团队中",
+          "replacement_literal": "\"不在 Cursor Enterprise 团队中\""
+        },
+        {
+          "relative_path": "Contents/Resources/app/out/vs/workbench/workbench.glass.main.js",
+          "bundle": "workbench.glass.main.js",
+          "locator": "Contents/Resources/app/out/vs/workbench/workbench.glass.main.js@40044433",
+          "offset": 40044433,
+          "end": 40044442,
+          "original_literal": "\"Grouped\"",
+          "original_literal_sha256": "0b63d8f1aea1690e1d337051322f72de26f5e2608492b4f46dae5e476fe32720",
+          "quote": "\"",
+          "literal_kind": "string",
+          "field": "label",
+          "field_evidence": {
+            "field": "label",
+            "sibling_keys": [
+              "ariaLabel",
+              "label",
+              "value"
+            ],
+            "sibling_values": [
+              {
+                "key": "ariaLabel",
+                "value": "分组的紧凑编辑和 Shell"
+              },
+              {
+                "key": "label",
+                "value": "Grouped"
+              },
+              {
+                "key": "value",
+                "value": "compact-grouped"
+              }
+            ]
+          },
+          "context_before": "式，显示编辑差异及 Shell 输出\",label:\"Detailed\",value:\"detailed\"},$Qg=[fMl,{ariaLabel:\"带差异和紧凑 Shell 的编辑\",label:\"差异聚焦\",value:\"compact-shells\"},{ariaLabel:\"紧凑编辑和紧凑 Shell，不分组\",label:\"Balanced\",value:\"compact-ungrouped\"},{ariaLabel:\"分组的紧凑编辑和 Shell\",label:",
+          "context_after": ",value:\"compact-grouped\"},{ariaLabel:\"分组的紧凑工具调用\",label:\"Compact\",value:\"compact-all-grouped\"}];function UQg(t){const e=q9e(5),{option:n}=t;let i;e[0]!==n?(i=IF(RwS,{option:n}),e[0]=n,e[1]=i):i=e[1];let r;return e[2]!==n.value||e[3]!==i?(r=I",
+          "context_sha256": "3c4ca9542d45f2295bc55a4eccbb10bbb38e6372359a32449d9c9f71161ce81e",
+          "original": "Grouped",
+          "translation": "分组",
+          "replacement_literal": "\"分组\""
+        }
+      ]
+    }
+  ]
+}
