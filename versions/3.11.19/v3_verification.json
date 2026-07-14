@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "cursor_version": "3.11.19",
+  "plan": "v3_combined_plan.json",
+  "plan_sha256": "42598ebaed5cd9b71cd9e89f38d6bd12a5a57dac0d85bce7b68a5b8c0e6d08c3",
+  "files_checked": 3,
+  "all_node_checks_passed": true,
+  "byte_exact_restore": true,
+  "elapsed_seconds": 0.632,
+  "results": [
+    {
+      "relative_path": "Contents/Resources/app/out/vs/workbench/workbench.anysphere-ui-automations.js",
+      "patched_sha256_match": true,
+      "node_check": true,
+      "node_stderr": ""
+    },
+    {
+      "relative_path": "Contents/Resources/app/out/vs/workbench/workbench.desktop.main.js",
+      "patched_sha256_match": true,
+      "node_check": true,
+      "node_stderr": ""
+    },
+    {
+      "relative_path": "Contents/Resources/app/out/vs/workbench/workbench.glass.main.js",
+      "patched_sha256_match": true,
+      "node_check": true,
+      "node_stderr": ""
+    }
+  ]
+}
